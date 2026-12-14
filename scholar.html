@@ -1,115 +1,81 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Scholaership Application</title>
-    <link rel="stylesheet" href="scholar.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d29">
+  <meta name="description" content="Explore scholarship opportunities and keep your search organized.">
+  <title>ScholarPath — find your next opportunity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="scholar.css">
+  <script src="scholar.js" defer></script>
 </head>
 <body>
-    <header>
-    <h1>Athena Nexus University</h1>
-    <h2>The Future Begins Here</h2>
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSalAmCrYKx949bizVzYjWtVueOj8RlwMRNkEcXcc-AA7xD085t3nlFYFI&s" alt="University campus" width="250" height="250">
-    <p><strong>Mission:</strong> Empowering students through education and opportunity</p>
-</header>
-<nav>
-    <a href="#about">About</a> |
-    <a href="#scholarships">Scholarships</a> |
-    <a href="#requirements">Requirements</a> |
-    <a href="#apply">Apply</a>
-</nav>
-<main>
-  <section id="about" class="about">
-    <h2>About the University</h2>
-    <p><strong>Mission:</strong> to provide quality education and global opportunities.</p>
-    <p><strong>Vision:</strong> to become a world-class research university.</p>
-    <p><strong>Departments:</strong> Computer Science, Engineering, Medicine, Business.</p>
-  </section>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="ScholarPath home"><span class="brand-mark" aria-hidden="true">S</span><span>scholar<span class="brand-accent">path</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="#opportunities" data-view="all">Explore scholarships</a><a href="#about">About</a><a href="#requirements">How it works</a>
+        <a class="saved-nav" href="#opportunities" data-view="saved">Saved <span id="saved-count" class="count-pill">0</span></a>
+        <a class="nav-cta" href="#opportunities">Find a scholarship <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
 
-  <section id="scholarships" class="scholarships">
-    <h2>Scholarships Available</h2>
-    <ul>
-      <li><strong>Merit-based Scholarship:</strong> Full tuition and health insurance for top students.</li>
-      <li><strong>Need-based Scholarship:</strong> Financial aid for low-income students.</li>
-      <li><strong>International Scholarship:</strong> Support for foreign students.</li>
-    </ul>
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT CHAPTER STARTS HERE</p>
+          <h1>Make your ambition<br> <em>affordable.</em></h1>
+          <p class="hero-description">A clearer way to discover scholarships that fit your goals. Explore opportunities, compare the details, and keep your favorites close.</p>
+          <a class="button button-light" href="#opportunities">Explore opportunities <span aria-hidden="true">↓</span></a>
+          <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span>Thoughtful discovery for your next big step.</span></div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Illustration of a student carrying books beside an open book">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div><div class="art-book"><span></span><span></span><span></span><i></i></div>
+          <div class="art-student"><div class="student-head"></div><div class="student-hair"></div><div class="student-body"></div><div class="student-arm"></div><div class="student-book"></div><div class="student-leg leg-one"></div><div class="student-leg leg-two"></div></div>
+          <div class="art-spark spark-one">✦</div><div class="art-spark spark-two">✦</div>
+          <div class="art-caption"><span>Find your fit</span><strong>Opportunity is closer than you think.</strong></div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>DISCOVER WITH PURPOSE</span><span>01 — 04</span></div>
+    </section>
 
-    <table>
-      <tr>
-        <th>Type</th>
-        <th>Benefits</th>
-        <th>Duration</th>
-      </tr>
-      <tr>
-        <td>Merit</td>
-        <td>100% tuition</td>
-        <td>4 years</td>
-      </tr>
-      <tr>
-        <td>Need-based</td>
-        <td>50% tuition + stipend</td>
-        <td>4 years</td>
-      </tr>
-    </table>
-  </section>
+    <section id="opportunities" class="opportunities section-shell">
+      <div class="section-heading">
+        <div><p class="eyebrow eyebrow-dark">THE OPPORTUNITY BOARD</p><h2>Find the right <em>opening.</em></h2><p class="section-intro">Search and save sample opportunities as you plan your next move.</p></div>
+        <div class="heading-aside"><span class="live-dot"></span> A more focused search</div>
+      </div>
+      <div class="demo-notice" role="note"><span aria-hidden="true">ⓘ</span><span><strong>Demo listings:</strong> These sample scholarships are fictional and for interface demonstration only. Verify all details with an institution before applying.</span></div>
 
-  <section id="requirements" class="requirements">
-    <h2>Requirements</h2>
-    <ul>
-      <li>Minimum GPA: 3.0</li>
-      <li>High school certificate</li>
-      <li>Letter(s) of recommendation</li>
-      <li>Deadline: 23 February 2026</li>
-      <li>Motivation letter</li>
-      <li>Interview</li>
-      <li>CV / Resume</li>
-      <li>Application fee: 700 ETB</li>
-    </ul>
-  </section>
+      <div class="search-panel" aria-label="Scholarship search and filters">
+        <label class="search-box" for="search-input"><span aria-hidden="true" class="search-icon">⌕</span><span class="sr-only">Search scholarships</span><input id="search-input" type="search" placeholder="Try a subject, country, or keyword" autocomplete="off"><kbd>/</kbd></label>
+        <div class="filter-row">
+          <label><span>Country</span><select id="country-filter"><option value="">Any country</option></select></label>
+          <label><span>Study level</span><select id="degree-filter"><option value="">Any level</option></select></label>
+          <label><span>Field of study</span><select id="field-filter"><option value="">Any field</option></select></label>
+          <label><span>Funding</span><select id="funding-filter"><option value="">Any funding</option></select></label>
+          <button type="button" id="clear-filters" class="clear-button">Clear filters</button>
+        </div>
+      </div>
 
-  <section id="apply" class="apply">
-    <h2>Apply Now</h2>
-    <form id="appForm">
-      <div class="form-group">
-        <label for="fullName">Full name</label>
-        <input type="text" id="fullName" name="fullName" required>
-      </div>
-      <div class="form-group">
-        <label for="email">Email address</label>
-        <input type="email" id="email" name="email" required>
-      </div>
-      <div class="form-group">
-        <label for="birthdate">Birthdate</label>
-        <input type="date" id="birthdate" name="birthdate" required>
-      </div>
-      <div class="form-group">
-        <label for="education">Educational background</label>
-        <textarea id="education" name="education" rows="3" required></textarea>
-      </div>
-      <div class="form-group">
-        <label for="cv">Upload CV/Certificate</label>
-        <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required>
-      </div>
-      <div class="form-group">
-        <label for="letter">Letter of intent</label>
-        <textarea id="letter" name="letter" rows="4" required></textarea>
-      </div>
-      <div class="form-group checkbox-group">
-        <label>
-          <input type="checkbox" id="agree" name="agree" required>
-          I agree to the <a href="#">terms and conditions</a>.
-        </label>
-      </div>
-      <button type="submit">Submit Application</button>
-    </form>
-    <p id="statusMessage" class="hidden"></p>
-  </section>
-</main>
-<footer>
-    <p>2026 Scholarship Application|created by mehret Araya</p>
-    <p>address:Addis Ababa, Ethiopia</p>
+      <div class="results-bar"><p id="results-summary" aria-live="polite"></p><div class="view-tabs" role="group" aria-label="Scholarship view"><button type="button" class="view-tab active" data-view="all" aria-pressed="true">All opportunities</button><button type="button" class="view-tab" data-view="saved" aria-pressed="false">Saved <span id="saved-tab-count">0</span></button></div></div>
+      <div id="scholarship-grid" class="scholarship-grid" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden><div class="empty-icon" aria-hidden="true">⌕</div><h3 id="empty-title">No matches yet</h3><p id="empty-copy">Try adjusting your search or clearing one of the filters.</p><button type="button" id="empty-clear" class="button button-outline">Clear filters</button></div>
+    </section>
 
-</footer>
+    <section id="about" class="about-band"><div class="about-inner"><div class="about-mark" aria-hidden="true">✳</div><div><p class="eyebrow">A LITTLE MORE CLARITY</p><h2>Opportunity should feel<br>like a <em>possibility.</em></h2></div><p class="about-copy">ScholarPath is a simple discovery experience designed to help students organize their search. Use the filters to narrow your focus and save opportunities to revisit later.</p></div></section>
+
+    <section id="requirements" class="how-section section-shell"><div class="section-heading compact"><div><p class="eyebrow eyebrow-dark">START WHERE YOU ARE</p><h2>A search that feels <em>manageable.</em></h2></div></div><div class="steps"><article><span class="step-number">01</span><h3>Explore</h3><p>Search by subject, destination, study level, or funding type.</p></article><article><span class="step-number">02</span><h3>Compare</h3><p>Review the information provided and check details with the source institution.</p></article><article><span class="step-number">03</span><h3>Keep close</h3><p>Save promising options in this browser and come back when you’re ready.</p></article></div></section>
+
+    <section id="apply" class="contact-cta"><div><p class="eyebrow">READY FOR YOUR NEXT STEP?</p><h2>Build a search that<br>works for <em>you.</em></h2></div><a class="button button-light" href="#opportunities">Browse scholarships <span aria-hidden="true">↗</span></a></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">S</span><span>scholar<span class="brand-accent">path</span></span></a><p>Made to make the search feel a little easier.</p><p class="footer-small">ScholarPath demo · No applications are submitted through this site.</p><a class="back-top" href="#home">Back to top ↑</a></footer>
 </body>
 </html>
